@@ -1,0 +1,14 @@
+<ModOps>
+  <ModOp GUID="5977" Merge="FreeAreaProductivity">
+    <FreeAreaProductivity>
+      <NeededArea>60</NeededArea>
+    </FreeAreaProductivity>
+  </ModOp>
+  <ModOp GUID="5977" Merge="EffectSource">
+    <EffectSource>
+      <RadiusDistance>16</RadiusDistance>
+      <StreetDistance>20</StreetDistance>
+    </EffectSource>
+  </ModOp>
+</ModOps>
+
